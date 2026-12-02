@@ -16,8 +16,6 @@
  *   8. Print the new list
  */
 
-#include <stdio.h>
-
 #define MAX 100
 
 int main(void)
